@@ -1,0 +1,4 @@
+PowerShell, uruchom jako administrator
+cd do folderu wtyczki
+Set-ExecutionPolicy RemoteSigned -Scope Process
+.\install_extension.ps1
